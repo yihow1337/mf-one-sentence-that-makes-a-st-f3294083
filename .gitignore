@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local build / scratch output
+/output/
+out/
+tmp/
+*.tmp
+
+# Editor and OS cruft
+.DS_Store
+.idea/
+.vscode/
